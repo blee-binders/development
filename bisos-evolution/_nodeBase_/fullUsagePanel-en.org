@@ -84,11 +84,30 @@ SCHEDULED: <2026-08-23 Sun>
 Move platformLimits.cs to bisos.platform
 
 ** -B|
+####+BEGIN: blee:bxPanel:foldingSection :outLevel 0 :sep t :title "Personal Unsorted" :anchor "" :extraInfo ""
+* /[[elisp:(beginning-of-buffer)][|^]]  [[elisp:(blee:menu-sel:navigation:popupMenu)][Ξ]] [[elisp:(delete-other-windows)][|1]]/ 
+* [[elisp:(show-all)][(>]]  _[[elisp:(blee:menu-sel:outline:popupMenu)][±]]_  _[[elisp:(blee:menu-sel:navigation:popupMenu)][Ξ]]_     [[elisp:(outline-show-subtree+toggle)][| _Personal Unsorted_: |]]    [[elisp:(org-shifttab)][<)]] E|
+####+END
+** +
+** TODO Response to Emacs Conf
+** TODO Insurance Billing Followup
+** TODO Dec. Travel -- EWC email
+** TODO Comcast revisit -- renewal
+** TODO Monthly Payments
+** TODO Pick up at KP for MS
+** -B|
 ####+BEGIN: blee:bxPanel:foldingSection :outLevel 0 :sep t :title "Unsorted" :anchor "" :extraInfo ""
 * /[[elisp:(beginning-of-buffer)][|^]]  [[elisp:(blee:menu-sel:navigation:popupMenu)][Ξ]] [[elisp:(delete-other-windows)][|1]]/
 * [[elisp:(show-all)][(>]]  _[[elisp:(blee:menu-sel:outline:popupMenu)][±]]_  _[[elisp:(blee:menu-sel:navigation:popupMenu)][Ξ]]_     [[elisp:(outline-show-subtree+toggle)][| _Unsorted_: |]]    [[elisp:(org-shifttab)][<)]] E|
 ####+END
 ** +
+** TODO Confirm passwd for tigervnc
+** TODO Use example of /bx-echo to walk through aiActivity for video
+** TODO Add |P| for prompt, before |S| -- Those that come before |P| are done locally - Some Prompt convention
+** TODO With |P| and |S| add /bx-git-pull
+** TODO On the drop down menu add todo-do and todo-done and transient
+** TODO Add Stage for aiActivity to yasnipets
+** TODO bx:dblock:lcnt:bash:figsList should have an :exclusionList
 ** TODO Re-Create bisos.aiActivity
 ** TODO Different  bisos.aiActivity examples when base already exists
 ** TODO Add Emacs intgration to aiActivity
