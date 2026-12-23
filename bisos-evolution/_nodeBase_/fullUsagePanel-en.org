@@ -89,12 +89,9 @@ Move platformLimits.cs to bisos.platform
 * [[elisp:(show-all)][(>]]  _[[elisp:(blee:menu-sel:outline:popupMenu)][±]]_  _[[elisp:(blee:menu-sel:navigation:popupMenu)][Ξ]]_     [[elisp:(outline-show-subtree+toggle)][| _Personal Unsorted_: |]]    [[elisp:(org-shifttab)][<)]] E|
 ####+END
 ** +
-** TODO Response to Emacs Conf
 ** TODO Insurance Billing Followup
-** TODO Dec. Travel -- EWC email
 ** TODO Comcast revisit -- renewal
 ** TODO Monthly Payments
-** TODO Pick up at KP for MS
 ** -B|
 ####+BEGIN: blee:bxPanel:foldingSection :outLevel 0 :sep t :title "Unsorted" :anchor "" :extraInfo ""
 * /[[elisp:(beginning-of-buffer)][|^]]  [[elisp:(blee:menu-sel:navigation:popupMenu)][Ξ]] [[elisp:(delete-other-windows)][|1]]/
@@ -770,4 +767,3 @@ git config --global pull.rebase false
 # eval: (blee:fill-column-indicator/enable)
 # eval: (bx:load-file:ifOneExists "./panelActions.el")
 # End:
-
