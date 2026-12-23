@@ -102,12 +102,14 @@ Move platformLimits.cs to bisos.platform
 * [[elisp:(show-all)][(>]]  _[[elisp:(blee:menu-sel:outline:popupMenu)][±]]_  _[[elisp:(blee:menu-sel:navigation:popupMenu)][Ξ]]_     [[elisp:(outline-show-subtree+toggle)][| _Unsorted_: |]]    [[elisp:(org-shifttab)][<)]] E|
 ####+END
 ** +
-** TODO Confirm passwd for tigervnc
+** TODO LCNT commands layerings:  lcntWeb-gens.cs ---  creates library and access pages. lcnLcntOutputs etc
+** TODO LCNT Container: build from scracth to access page and library with reveal as primary content  
+** TODO LCNT VM: Reproduce everything from scratch test out audio
+** TODO LCNT aiActivity: Missing layering, revisit structure and individual slides
 ** TODO Use example of /bx-echo to walk through aiActivity for video
 ** DONE Add |P| for prompt, before |S| -- Those that come before |P| are done locally - Some Prompt convention
 ** DONE With |P| and |S| add /bx-git-pull
 ** TODO On the drop down menu add todo-do and todo-done and transient
-** TODO Add Stage for aiActivity to yasnipets
 ** TODO bx:dblock:lcnt:bash:figsList should have an :exclusionList
 ** DONE Re-Create bisos.aiActivity
 ** TODO Different  bisos.aiActivity examples when base already exists
@@ -123,7 +125,7 @@ Test through usgAcctGit with bro_rawBisos
 ** DONE [#A] Layer airflow on top of bisos.postgres and verify with raw-bisos (admin passwd as airflow)
 SCHEDULED: <2026-10-03 Sat>
 Needs entries in bro_rawBisos CBMs. Needs ordering. Needs -sbom inclusion.
-** TODO [#A] Add and test VNC with  and without password
+** TODO [#A] Add and test VNC (tigervnc) with  and without password
 SCHEDULED: <2026-10-03 Sat>
 Test both in container and in pure VM.
 ** TODO [#A] Add gitleaks to usgAcct workflow. And other parts to gitist. Create usgAcctGit.cs through gitistUsgConfig.cs
@@ -203,14 +205,6 @@ SCHEDULED: <2026-09-08 Tue>
 .gitConfig and .gitConfigBISOS
 Find a way so that if the destination is github  email is one thing and
 if the destination is gitlab it is something else.
-** WAITING [#A] Better and more CBMs
-SCHEDULED: <2026-09-05 Sat>
-Better: Improve the .pcs model to not be limited  to sysd. Include induction.
-More:
-- Add other examples and proprietary
-- Add emacsSrcBuild -- As induction
-- Add bleeBuild -- As induction
-- Add lcnt -- As induction
 ** TODO [#A] _IMPORTANT_ Missing noipv6.sh in nginx cbm.
 SCHEDULED: <2026-09-05 Sat>
 ** WAITING [#A] Add to Realms the concept of other manifested in /de/example -- comping from github.examples.de
