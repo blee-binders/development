@@ -92,6 +92,10 @@ Move platformLimits.cs to bisos.platform
 ** TODO Insurance Billing Followup
 ** TODO Comcast revisit -- renewal
 ** TODO Monthly Payments
+** TODO Look into T-Mobile Contest Participation
+** TODO Domains Renewal
+** TODO Annual Report 12/31
+** TODO car appt
 ** -B|
 ####+BEGIN: blee:bxPanel:foldingSection :outLevel 0 :sep t :title "Unsorted" :anchor "" :extraInfo ""
 * /[[elisp:(beginning-of-buffer)][|^]]  [[elisp:(blee:menu-sel:navigation:popupMenu)][Ξ]] [[elisp:(delete-other-windows)][|1]]/
@@ -100,23 +104,23 @@ Move platformLimits.cs to bisos.platform
 ** +
 ** TODO Confirm passwd for tigervnc
 ** TODO Use example of /bx-echo to walk through aiActivity for video
-** TODO Add |P| for prompt, before |S| -- Those that come before |P| are done locally - Some Prompt convention
-** TODO With |P| and |S| add /bx-git-pull
+** DONE Add |P| for prompt, before |S| -- Those that come before |P| are done locally - Some Prompt convention
+** DONE With |P| and |S| add /bx-git-pull
 ** TODO On the drop down menu add todo-do and todo-done and transient
 ** TODO Add Stage for aiActivity to yasnipets
 ** TODO bx:dblock:lcnt:bash:figsList should have an :exclusionList
-** TODO Re-Create bisos.aiActivity
+** DONE Re-Create bisos.aiActivity
 ** TODO Different  bisos.aiActivity examples when base already exists
 ** TODO Add Emacs intgration to aiActivity
 ** TODO change libre.org.here to example.org.here
 ** TODO Add DRF Django to csPlayer
 ** TODO Capture Abstract Static Content Tree Web Sites at bisos-web
-** TODO [#A] LOOP  merge ai-templates 
+** DONE [#A] LOOP  merge ai-templates 
 SCHEDULED: <2026-10-03 Sat>
 ** TODO [#A] Add to bisos.gitist -- gitistUsgConfig.cs which manages .gitconfig, .gitconfig-bisos .githook
 SCHEDULED: <2026-10-03 Sat>
 Test through usgAcctGit with bro_rawBisos
-** TODO [#A] Layer airflow on top of bisos.postgres and verify with raw-bisos (admin passwd as airflow)
+** DONE [#A] Layer airflow on top of bisos.postgres and verify with raw-bisos (admin passwd as airflow)
 SCHEDULED: <2026-10-03 Sat>
 Needs entries in bro_rawBisos CBMs. Needs ordering. Needs -sbom inclusion.
 ** TODO [#A] Add and test VNC with  and without password
